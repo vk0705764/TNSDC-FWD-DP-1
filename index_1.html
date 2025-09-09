@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mohammed safiullah R - Portfolio</title>
+  <style>
+    /* Basic reset */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Helvetica Neue", Arial, sans-serif;
+      background: #fafafa;
+      color: #222;
+      line-height: 1.5;
+      -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+    }
+
+    /* Top header and nav */
+    .topbar {
+      background: #222;
+      color: #fff;
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand {
+      display:flex;
+      align-items:center;
+      gap:12px;
+    }
+    .brand .logo {
+      width:36px; height:36px; border-radius:6px; background: linear-gradient(90deg,#1fa2ff,#12d8fa);
+      display:inline-block;
+    }
+    .brand h1 {
+      font-size:1.05rem;
+      font-weight:700;
+      letter-spacing:0.4px;
+    }
+    .brand p { font-size:0.85rem; opacity:0.9; margin-left:6px; }
+
+    nav.mainnav {
+      display:flex;
+      gap:18px;
+      align-items:center;
+    }
+    nav.mainnav a {
+      color:#fff; text-decoration:none; font-weight:600; opacity:0.95;
+      padding:6px 8px;
+    }
+    nav.mainnav a:hover { text-decoration:underline; }
+
+    /* Hero / Intro */
+    .hero {
+      background: linear-gradient(180deg,#ffffff 0%, #f0f6ff 40%);
+      padding: 48px 20px;
+      text-align:center;
+    }
+    .hero .profile-img {
+      width:140px; height:140px; object-fit:cover; border-radius:50%;
+      border:4px solid #222; display:block; margin: 0 auto 18px;
+      background:#ddd;
+    }
+    .hero h2 { font-size:1.4rem; margin-bottom:6px; }
+    .hero p.lead { max-width:900px; margin: 0 auto; color:#444; padding:0 12px; }
+
+    /* Projects band */
+    .projects-wrapper {
+      max-width:1100px;
+      margin: 28px auto;
+      padding: 0 18px 28px;
+    }
+    .projects-title { text-align:center; margin: 12px 0 22px; font-size:1.35rem; font-weight:700; }
+
+    .projects-grid {
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap:18px;
+    }
+    .project-card {
+      background: #cf6b6b;
+      color:#2a1717;
+      padding:22px;
+      border-radius:12px;
+      min-height:120px;
+      display:flex;
+      flex-direction:column;
+      justify-content:center;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+      text-align:center;
+    }
+    .project-card h3 { margin-bottom:8px; font-size:1.05rem; font-weight:700; }
+    .project-card p { font-size:0.95rem; opacity:0.95; }
+
+    /* Contact section */
+    .contact-section {
+      background:#fff;
+      padding:46px 20px;
+      text-align:center;
+    }
+    .contact-card {
+      width:100%;
+      max-width:620px;
+      margin: 0 auto;
+      background:#fff;
+      padding:26px;
+      border-radius:8px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+    }
+    .contact-card form { display:flex; flex-direction:column; gap:14px; }
+    .contact-card input[type="text"],
+    .contact-card input[type="email"],
+    .contact-card textarea {
+      width:100%;
+      padding:12px 14px;
+      border:1px solid #ccc;
+      border-radius:4px;
+      font-size:0.95rem;
+      resize:vertical;
+    }
+    .contact-card textarea { min-height:100px; max-height:220px; }
+    .btn-send {
+      display:inline-block;
+      background: linear-gradient(90deg,#4aa8ff,#39b2ff);
+      color: white;
+      padding:12px 20px;
+      border-radius:6px;
+      border:0;
+      font-weight:700;
+      letter-spacing:0.3px;
+      cursor:pointer;
+      width:100%;
+    }
+
+    /* Footer */
+    footer.site-footer {
+      background:#222;
+      color:#fff;
+      padding:16px 20px;
+      margin-top:28px;
+      text-align:center;
+      font-size:0.95rem;
+    }
+
+    /* small details */
+    .meta {
+      color:#666; font-size:0.9rem; margin-top:6px;
+    }
+
+    /* Responsive */
+    @media (max-width:980px) {
+      .projects-grid { grid-template-columns: repeat(2, 1fr); }
+      .brand h1 { font-size:0.98rem; }
+    }
+    @media (max-width:640px) {
+      .projects-grid { grid-template-columns: 1fr; }
+      nav.mainnav { display:none; } /* simple mobile hide */
+      .topbar { padding:12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Nav -->
+  <div class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"></span>
+      <div>
+        <h1>Mohammed safiullah R</h1>
+        <p style="font-size:0.78rem; margin-top:3px;">B.Sc Computer Science Student</p>
+      </div>
+    </div>
+
+    <nav class="mainnav" aria-label="Main navigation">
+      <a href="#about">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <a href="#resume">Resume</a>
+    </nav>
+  </div>
+
+  <!-- Hero / About -->
+  <section class="hero" id="about">
+    <img src="https://lh3.googleusercontent.com/d/1u95q3s28obaTRgmqsGqXGsqD8VgvJkz6" alt="Mohammed photo" class="profile-img" />
+    <h2>Hello — I'm <strong>Mohammed safiullah R</strong></h2>
+    <p class="lead">
+      I am a student enthusiastic about technology and design. I enjoy building interactive, user-friendly web applications and learning new tools in the tech world.
+      I am focusing on backend development and core web technologies (HTML, CSS, Java).
+    </p>
+  </section>
+
+  <!-- Projects -->
+  <div class="projects-wrapper" id="projects">
+    <div class="projects-title">My Projects</div>
+
+    <div class="projects-grid" role="list">
+      <div class="project-card" role="listitem">
+        <h3>Project 1</h3>
+        <p>A simple responsive website.</p>
+      </div>
+
+      <div class="project-card" role="listitem">
+        <h3>Project 2</h3>
+        <p>JavaScript-based quiz app.</p>
+      </div>
+
+      <div class="project-card" role="listitem">
+        <h3>Project 3</h3>
+        <p>Personal blog with CMS integration.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact / Form -->
+  <section class="contact-section" id="contact">
+    <h2>Contact Me</h2>
+    <div style="height:10px"></div>
+    <div class="contact-card" role="region" aria-label="Contact form">
+      <form id="contactForm" onsubmit="return handleSubmit(event)">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" placeholder="Your Message" required></textarea>
+        <button class="btn-send" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Resume / certificates -->
+  <section style="max-width:1100px;margin:28px auto;padding:0 18px;" id="resume">
+    <h2 style="text-align:center;margin-bottom:16px;">Resume & Certificates</h2>
+    <div style="display:flex; gap:18px; flex-wrap:wrap; justify-content:center;">
+      <div style="background:#fff;padding:16px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,0.06);min-width:240px;text-align:center;">
+        <img src="images/resume.jpg" alt="Resume preview" style="max-width:220px;border-radius:6px;display:block;margin:0 auto 10px;">
+        <a href="images/resume.jpg" target="_blank" style="display:inline-block;margin-top:8px;text-decoration:none;color:#0a66c2;font-weight:700;">View Full Resume</a>
+      </div>
+
+      <div style="background:#fff;padding:16px;border-radius:10px;box-shadow:0 6px 16px rgba(0,0,0,0.06);min-width:240px;text-align:center;">
+        <img src="images/certificate1.jpg" alt="Certificate" style="max-width:220px;border-radius:6px;display:block;margin:0 auto 10px;">
+        <div style="font-weight:700;margin-bottom:6px;">IBM Web Development Fundamentals</div>
+        <div class="meta">Issued: Aug 2025</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    © 2025 Mohammed safiullah R | All rights reserved
+  </footer>
+
+  <script>
+    // Simple contact form handler (client-side only)
+    function handleSubmit(e) {
+      e.preventDefault();
+      var name = document.getElementById('name').value.trim();
+      var email = document.getElementById('email').value.trim();
+      var message = document.getElementById('message').value.trim();
+
+      if (!name || !email || !message) {
+        alert('Please fill all fields before sending.');
+        return false;
+      }
+
+      // Basic email validation
+      var epattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!epattern.test(email)) {
+        alert('Please enter a valid email address.');
+        return false;
+      }
+
+      // For now we just show a success confirmation.
+      // Replace this block with fetch()/XHR to submit to your backend or email service.
+      alert('Thanks, ' + name + '! Your message has been noted (demo).');
+      document.getElementById('contactForm').reset();
+      return false;
+    }
+  </script>
+</body>
+</html>
